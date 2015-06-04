@@ -1,1 +1,1 @@
-This has been deprecated in favor of jsApp.
+This project has been deprecated in favor of jsApp.
